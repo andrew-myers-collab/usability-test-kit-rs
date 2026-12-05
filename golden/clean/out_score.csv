@@ -1,0 +1,10 @@
+type,id,n,mean,sd,ci_low,ci_high,benchmark,verdict
+participant,DEMO-P01,,75.0,,,,,
+participant,DEMO-P02,,100.0,,,,,
+participant,DEMO-P03,,50.0,,,,,
+participant,DEMO-P04,,82.5,,,,,
+participant,DEMO-P05,,67.5,,,,,
+participant,DEMO-P06,,87.5,,,,,
+participant,DEMO-P07,,57.5,,,,,
+participant,DEMO-P08,,80.0,,,,,
+study,,8,75.0,16.256866681058632,61.40675965651624,88.59324034348376,68.0,mean above

@@ -1,0 +1,17 @@
+{
+  "participants": [
+    {
+      "participant": "DEMO-E01",
+      "sus": 97.5
+    }
+  ],
+  "study": {
+    "n": 1,
+    "mean": 97.5,
+    "sd": null,
+    "low": null,
+    "high": null,
+    "benchmark": 68.0,
+    "verdict": "mean above"
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "task": "TA",
+    "x": 1,
+    "n": 2,
+    "rate": 0.5,
+    "rate_low": 0.09452865480086614,
+    "rate_high": 0.9054713451991339,
+    "geo": 12.0,
+    "geo_low": null,
+    "geo_high": null,
+    "median": 12.0,
+    "n_time": 1
+  },
+  {
+    "task": "TB",
+    "x": 0,
+    "n": 1,
+    "rate": 0.0,
+    "rate_low": 0.0,
+    "rate_high": 0.832505746172304,
+    "geo": 30.000000000000004,
+    "geo_low": null,
+    "geo_high": null,
+    "median": 30.0,
+    "n_time": 1
+  },
+  {
+    "task": "TC",
+    "x": 1,
+    "n": 1,
+    "rate": 1.0,
+    "rate_low": 0.16749425382769606,
+    "rate_high": 1.0,
+    "geo": 45.5,
+    "geo_low": null,
+    "geo_high": null,
+    "median": 45.5,
+    "n_time": 1
+  }
+]

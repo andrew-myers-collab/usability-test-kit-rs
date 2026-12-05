@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      # GitHub-hosted runners ship with rustup; make sure stable is current.
+      - name: Set up Rust
+        run: rustup update stable && rustup default stable
+      - name: Build
+        run: cargo build --verbose
+      - name: Test
+        run: cargo test --verbose
+      - name: Run demo
+        run: cargo run --quiet -- demo
+      # The defect samples have planted errors on purpose, so exit code 1 is expected.
+      - name: Defect check exits 1
+        shell: bash
+        run: |
+          set +e
+          cargo run --quiet -- check --sus samples/defects/sus.csv --tasks samples/defects/tasks.csv
+          code=$?
+          set -e
+          test "$code" -eq 1

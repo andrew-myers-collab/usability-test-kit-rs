@@ -1,0 +1,2 @@
+DEMO-E01  SUS 97.5
+SUS  n 1  mean 97.5  sd n/a  95% CI n/a  benchmark 68.0 (mean above)

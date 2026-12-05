@@ -1,0 +1,4 @@
+T1  success 7/8 87.5%  95% CI 50.8%..99.9%  time geo 92.6 s  95% CI 69.8..122.8  median 90.0  n_time 7
+T2  success 7/8 87.5%  95% CI 50.8%..99.9%  time geo 54.1 s  95% CI 44.9..65.1  median 55.0  n_time 7
+T3  success 6/8 75.0%  95% CI 40.1%..93.7%  time geo 102.9 s  95% CI 92.3..114.7  median 102.5  n_time 6
+T4  success 3/8 37.5%  95% CI 13.5%..69.6%  time geo 199.3 s  95% CI 155.3..255.8  median 200.0  n_time 3

@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "participant": "DEMO-P01",
+      "sus": 75.0
+    },
+    {
+      "participant": "DEMO-P02",
+      "sus": 100.0
+    },
+    {
+      "participant": "DEMO-P03",
+      "sus": 50.0
+    },
+    {
+      "participant": "DEMO-P06",
+      "sus": 87.5
+    },
+    {
+      "participant": "DEMO-P07",
+      "sus": 57.5
+    },
+    {
+      "participant": "DEMO-P08",
+      "sus": 80.0
+    }
+  ],
+  "study": {
+    "n": 6,
+    "mean": 75.0,
+    "sd": 18.641351882307248,
+    "low": 55.43391860259188,
+    "high": 94.56608139740811,
+    "benchmark": 68.0,
+    "verdict": "mean above"
+  }
+}

@@ -1,0 +1,17 @@
+[package]
+name = "usability-test-kit-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Score SUS sheets and task logs from small usability tests (Rust port of usability-test-kit)."
+publish = false
+
+[lib]
+name = "usability_test_kit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "usability-test-kit"
+path = "src/main.rs"
+
+[dependencies]

@@ -1,0 +1,9 @@
+SUS010 warning: line 4: DEMO-P03 gave the same answer 3 to all 10 items (items alternate tone)
+SUS001 error: line 5: DEMO-P04 q1 = '6' is not an integer 1..5 (sheet left out)
+SUS002 error: line 6: DEMO-P05 has blank item(s) q4 (sheet not scored)
+SUS003 error: line 10: duplicate participant DEMO-P02 (row left out)
+TSK001 error: line 5: DEMO-P04 T1 success 'Y' is not 0 or 1 (row left out)
+TSK002 error: line 6: DEMO-P05 T1 time_s '-5' is not a number > 0 (row left out)
+TSK003 error: line 18: DEMO-P01 T2 appears more than once (row left out)
+TSK011 info: DEMO-P07 T1 time 2000.0 s is more than 3 x the task geometric mean 149.4 s (kept)
+TSK010 warning: DEMO-P99 is in the tasks file but not in the SUS file

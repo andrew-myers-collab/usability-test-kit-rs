@@ -1,0 +1,4 @@
+SUS010 warning: line 4: DEMO-P03 gave the same answer 3 to all 10 items (items alternate tone)
+SUS001 error: line 5: DEMO-P04 q1 = '6' is not an integer 1..5 (sheet left out)
+SUS002 error: line 6: DEMO-P05 has blank item(s) q4 (sheet not scored)
+SUS003 error: line 10: duplicate participant DEMO-P02 (row left out)

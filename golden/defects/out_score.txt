@@ -1,0 +1,7 @@
+DEMO-P01  SUS 75.0
+DEMO-P02  SUS 100.0
+DEMO-P03  SUS 50.0
+DEMO-P06  SUS 87.5
+DEMO-P07  SUS 57.5
+DEMO-P08  SUS 80.0
+SUS  n 6  mean 75.0  sd 18.6  95% CI 55.4..94.6  benchmark 68.0 (mean above)
