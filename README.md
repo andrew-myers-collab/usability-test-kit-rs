@@ -1,5 +1,7 @@
 # usability-test-kit-rs
 
+[![ci](https://github.com/andrew-myers-collab/usability-test-kit-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/usability-test-kit-rs/actions/workflows/ci.yml)
+
 A Rust port of the Python project `usability-test-kit`, with the same rules, rule IDs, rounding and exit codes.
 
 After a small usability test, System Usability Scale (SUS) sheets and task logs are often scored by hand, with reversed items scored wrongly and no confidence intervals for 5 to 20 participants. This tool reads SUS answers and task results from CSV, scores SUS with the published method, summarizes task success and task time with small-sample intervals, and writes a short text or Markdown report. It scores data. It does not make a usability engineering file compliant, and it makes no claim of conformity to IEC 62366-1 or ISO 9241-11.
